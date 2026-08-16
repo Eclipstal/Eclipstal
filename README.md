@@ -20,7 +20,7 @@ $\color{#F7D656}{\small\textsf{[WARNING]:\ {ᴛʜɪꜱ\ ʟᴀʏᴏᴜᴛ\ ɪꜱ\
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <p align="left">
-  $\color{#F7D656}{\textsf{\textit{\ ᴋᴏᴀ:\ ꜱᴇʟᴇᴄᴛɪᴠᴇ\ ᴏɴ\ ᴄᴇʀᴛᴀɪɴ\ ꜰᴏʟᴋꜱ:\ ᴏᴄ\ ꜰɪxᴀᴛᴇᴅ:\ ꜰᴇᴇʟ\ ꜰʀᴇᴇ\ ᴛᴏ\  ɪɴᴛ.}}}$
+  $\color{#F7D656}{\textsf{\textit{ ɴᴀᴍᴇ:\ ᴋᴏᴀ\ :\ ꜱᴇʟᴇᴄᴛɪᴠᴇ\ ᴏɴ\ ᴄᴇʀᴛᴀɪɴ\ ꜰᴏʟᴋꜱ\ :\ ᴏᴄ\ ꜰɪxᴀᴛᴇᴅ\ :\ ꜰᴇᴇʟ\ ꜰʀᴇᴇ\ ᴛᴏ\  ɪɴᴛ.}}}$
 </p>
 
  <p align="left">
