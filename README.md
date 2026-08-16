@@ -4,7 +4,8 @@
   <br><br>
 
 
-<img width="475" height="650" alt="EVE" src="https://github.com/user-attachments/assets/8736096b-89ff-4d04-ad6c-215ca14fb00b" />
+<img width="261" height="415" alt="EVE" src="https://github.com/user-attachments/assets/21311b16-39aa-477f-b5c9-717302aaa484" />
+
   <br><br> 
 
 
