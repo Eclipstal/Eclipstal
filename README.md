@@ -14,14 +14,28 @@
 ![](https://komarev.com/ghpvc/?username=Eclipstal&label=Citzens+Of+JCorp&color=yellow&style=for-the-badge&base=0)
 <img alt="Static Badge" src="https://img.shields.io/badge/Singularity-F7D656?style=for-the-badge&logoSize=auto&labelColor=F7D656&cacheSeconds=3600&link=%3Cobject%3E">
 
+<p align="middle">
+$\color{#F7D656}{\small\textsf{[WARNING]:\ {ᴛʜɪꜱ\ ʟᴀʏᴏᴜᴛ\ ɪꜱ\ ᴏᴄ-ʙᴀꜱᴇᴅ\ ᴀɴᴅ\ ɴᴏᴛ\ ᴄᴀɴᴏɴ\ ᴛᴏ\ ᴘʀᴏᴊᴇᴄᴛᴍᴏᴏɴ\ ᴀɴᴅ\ ᴄᴏᴘᴘᴇʀ9.}}}$
+</p>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<p align="left">
+  $\color{#F7D656}{\textsf{\textit{\ ᴋᴏᴀ:\ ꜱᴇʟᴇᴄᴛɪᴠᴇ\ ᴏɴ\ ᴄᴇʀᴛᴀɪɴ\ ꜰᴏʟᴋꜱ:\ ᴏᴄ\ ꜰɪxᴀᴛᴇᴅ:\ ꜰᴇᴇʟ\ ꜰʀᴇᴇ\ ᴛᴏ\  ɪɴᴛ.}}}$
+</p>
+
+ <p align="left">
+  $\color{#F7D656}{\textsf{\textit{\ ᴜꜱᴇʀ\ ᴇɴᴄᴏᴜʀᴀɢᴇᴅ\ ꜰᴏʀ\ ᴄᴜᴅᴅʟᴇꜱ\ ᴀɴᴅ\ ʜᴜɢ\ ᴜɴʟᴇꜱꜱ\ ꜱᴛᴀᴛᴇᴅ\ ᴏᴛʜᴇʀᴡɪꜱᴇ.}}}$
+</p>
+
+ <p align="left">
+  $\color{#F7D656}{\textsf{\textit{\ ᴘʀᴏᴊᴇᴄᴛᴍᴏᴏɴ,\ ᴘɪʟɢʀᴀᴍᴍᴇᴅ (ʀʙʟx),\ ʙꜱꜱ (ʀʙʟx),\ ᴀɴᴅ\ ᴡᴀʏʏ\ ᴍᴏʀᴇ!}}}$
+</p>
 
 
- 
- <div align="left">
-    <font color="#F7D656">
-      <i>
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; this layout is PURELY oc-based and fictional!!!! (projectmoon + murder drones).  <br>
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; projectmoon(LCB) ; pilgrammed (rbx) ; murder drones ; and wayyy moree.....
-       </i>
-    </font>
-  </div>
+<img width="791" height="148" alt="2026_08_15_0z5_Kleki" src="https://github.com/user-attachments/assets/b3c767a7-3d97-4756-9089-87dbcac3343d" />
+  <br><br>
+  <p align="middle">
+$\color{#F7D656}{\small\textsf{[CREDITS]:\ {ʙᴀɴɴᴇʀꜱ\ ɪɴ\ ᴘɪɴᴛᴇʀᴇꜱᴛ\ ᴀɴᴅ\ ᴀʀᴛ\ ʙʏ\ ᴍᴇ!}}}$
+</p> 
+    </div>
+
