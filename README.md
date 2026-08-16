@@ -31,6 +31,7 @@ $\color{#F7D656}{\small\textsf{[WARNING]:\ {ᴛʜɪꜱ\ ʟᴀʏᴏᴜᴛ\ ɪꜱ\
   $\color{#F7D656}{\textsf{\textit{\ ᴘʀᴏᴊᴇᴄᴛᴍᴏᴏɴ,\ ᴘɪʟɢʀᴀᴍᴍᴇᴅ (ʀʙʟx),\ ʙꜱꜱ (ʀʙʟx),\ ᴀɴᴅ\ ᴡᴀʏʏ\ ᴍᴏʀᴇ!}}}$
 </p>
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 <img width="791" height="148" alt="2026_08_15_0z5_Kleki" src="https://github.com/user-attachments/assets/b3c767a7-3d97-4756-9089-87dbcac3343d" />
   <br><br>
