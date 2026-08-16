@@ -1,10 +1,10 @@
 <div align="center">
 
-<img width="791" height="148" alt="2026_08_15_0z5_Kleki" src="https://github.com/user-attachments/assets/b3c767a7-3d97-4756-9089-87dbcac3343d" />
+<img width="1169" height="165" alt="2026_08_16_0hw_Kleki" src="https://github.com/user-attachments/assets/69ad4a3f-9e2a-4288-ac2c-434d8aad8e08" />
   <br><br>
 
 
-  <img src="https://github.com" width="505" height="360" alt="EVE" />
+<img width="475" height="650" alt="EVE" src="https://github.com/user-attachments/assets/8736096b-89ff-4d04-ad6c-215ca14fb00b" />
   <br><br> 
 
 
@@ -33,7 +33,7 @@ $\color{#F7D656}{\small\textsf{[WARNING]:\ {ᴛʜɪꜱ\ ʟᴀʏᴏᴜᴛ\ ɪꜱ\
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-<img width="791" height="148" alt="2026_08_15_0z5_Kleki" src="https://github.com/user-attachments/assets/b3c767a7-3d97-4756-9089-87dbcac3343d" />
+<img width="1169" height="165" alt="2026_08_16_0hw_Kleki" src="https://github.com/user-attachments/assets/69ad4a3f-9e2a-4288-ac2c-434d8aad8e08" />
   <br><br>
   <p align="middle">
 $\color{#F7D656}{\small\textsf{[CREDITS]:\ {ʙᴀɴɴᴇʀꜱ\ ɪɴ\ ᴘɪɴᴛᴇʀᴇꜱᴛ\ ᴀɴᴅ\ ᴀʀᴛ\ ʙʏ\ ᴍᴇ!}}}$
